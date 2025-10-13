@@ -13,14 +13,8 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Check if actor is code owner
-        if: github.actor != 'chornthorn'
-        run: |
-          echo "Release can only be created by the code owner (@chornthorn)"
-          exit 1
-
-      - name: Checkout code
-        uses: actions/checkout@v4
+    - name: Checkout code
+      uses: actions/checkout@v4
 
     - name: Setup Node.js
       uses: actions/setup-node@v4
