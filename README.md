@@ -1,4 +1,4 @@
-# Khode Keycloak Account UI
+# keycloak-account-ui
 
 A modern, responsive account management interface built for Keycloak, featuring a clean design with mock data for development and testing. Built with React, TypeScript, Tailwind CSS, and shadcn/ui components.
 
@@ -32,7 +32,7 @@ A modern, responsive account management interface built for Keycloak, featuring 
 
    ```bash
    git clone <repository-url>
-   cd khode-keycloak-account-ui
+   cd keycloak-account-ui
    ```
 
 2. **Install dependencies**
@@ -161,4 +161,4 @@ The interface is fully responsive and optimized for:
 
 ## License
 
-This project is part of the Khode ecosystem. See individual package licenses for details.
+This project is licensed under the MIT License. See LICENSE file for details.
